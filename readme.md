@@ -12,3 +12,6 @@ A lightweight game launcher that keeps your playtime in check and your game libr
 - Know exactly how much time you spend gaming
 - Keep every game organized and easy to find
 - Simple, focused, and lightweight
+
+### Resources
+baiduPan:
