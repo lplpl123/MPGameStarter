@@ -1,0 +1,9 @@
+pyinstaller -D -w --icon="Resources\logo.ico" --name MPGameStarter GUIMain_v0.0.6.py
+pyinstaller -D --icon="Resources\logo.ico" --name MPGameStarter GUIMain_v0.0.6.py
+
+
+pyinstaller -D -w --clean --collect-all PyQt5 --add-data "Resources;Resources" --icon="Resources\logo.ico" --name MPGameStarter GUIMain_v0.0.6.py
+pyinstaller -D -w --clean --collect-all PyQt5 --add-data "Resources;Resources" --icon="Resources\logo.ico" --name MPGameStarter GUIMain_v0.1.0.py
+
+
+pyinstaller -D -w --clean --collect-all PyQt5 --collect-all dxcam --hidden-import comtypes --hidden-import comtypes.stream --hidden-import numpy --add-data "Resources;Resources" --icon="Resources\logo.ico" --name MPGameStarter_v0.1.5 GUIMain_v0.1.0.py

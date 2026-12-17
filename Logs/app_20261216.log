@@ -1,0 +1,59 @@
+2026-12-16 13:23:20,571 [INFO] Main: ==================================================
+2026-12-16 13:23:20,571 [INFO] Main: MPGameStarter 启动
+2026-12-16 13:23:20,572 [INFO] Main:   python=D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe  frozen=False
+2026-12-16 13:25:28,352 [INFO] Main: ==================================================
+2026-12-16 13:25:28,352 [INFO] Main: MPGameStarter 启动
+2026-12-16 13:25:28,352 [INFO] Main:   python=D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe  frozen=False
+2026-12-16 13:26:31,547 [INFO] Main: ==================================================
+2026-12-16 13:26:31,548 [INFO] Main: MPGameStarter 启动
+2026-12-16 13:26:31,548 [INFO] Main:   python=D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe  frozen=False
+2026-12-16 13:28:30,280 [INFO] Main: ==================================================
+2026-12-16 13:28:30,280 [INFO] Main: MPGameStarter 启动
+2026-12-16 13:28:30,280 [INFO] Main:   python=D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe  frozen=False
+2026-12-16 13:31:15,354 [INFO] Main: ==================================================
+2026-12-16 13:31:15,354 [INFO] Main: MPGameStarter 启动
+2026-12-16 13:31:15,354 [INFO] Main:   python=D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe  frozen=False
+2026-12-16 13:31:26,763 [INFO] Launch: 启动游戏 name=Kingdom Rush Genesis path=D:\Games\Kingdomrush6\Kingdom Rush 6 - Genesis TD (2026)\Kingdom Rush Genesis.exe
+2026-12-16 13:31:26,786 [INFO] Launch: === launch() called ===
+2026-12-16 13:31:26,786 [INFO] Launch:   path       = D:\Games\Kingdomrush6\Kingdom Rush 6 - Genesis TD (2026)\Kingdom Rush Genesis.exe
+2026-12-16 13:31:26,786 [INFO] Launch:   exe_name   = Kingdom Rush Genesis.exe
+2026-12-16 13:31:26,786 [INFO] Launch:   args       = ''
+2026-12-16 13:31:26,786 [INFO] Launch:   cwd        = D:\Games\Kingdomrush6\Kingdom Rush 6 - Genesis TD (2026)
+2026-12-16 13:31:26,786 [INFO] Launch:   sys.executable = D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe
+2026-12-16 13:31:26,786 [INFO] Launch:   frozen?    = False
+2026-12-16 13:31:26,786 [INFO] Launch:   platform   = win32
+2026-12-16 13:31:26,786 [INFO] Launch:   os.path.exists(path) = True
+2026-12-16 13:31:26,786 [INFO] Launch:   os.path.exists(cwd)  = True
+2026-12-16 13:31:26,786 [INFO] Launch:   os.path.isfile(path) = True
+2026-12-16 13:32:41,018 [INFO] Launch:   Popen succeeded, pid=30512, returncode=None
+2026-12-16 13:32:41,043 [INFO] GameMonitor: 运行列表变化: [] -> ['kingdom rush genesis.exe']
+2026-12-16 13:32:42,608 [INFO] GameMonitor: 前台焦点变化: is_game=True
+2026-12-16 13:32:45,630 [INFO] GameMonitor: 前台焦点变化: is_game=False
+2026-12-16 13:32:47,127 [INFO] GameMonitor: 前台焦点变化: is_game=True
+2026-12-16 13:32:48,621 [INFO] GameMonitor: 前台焦点变化: is_game=False
+2026-12-16 13:32:56,124 [INFO] GameMonitor: 前台焦点变化: is_game=True
+2026-12-16 13:32:59,126 [INFO] GameMonitor: 运行列表变化: ['kingdom rush genesis.exe'] -> []
+2026-12-16 13:32:59,126 [INFO] GameMonitor: 前台焦点变化: is_game=False
+2026-12-16 13:33:01,896 [INFO] Launch: 游戏退出 name=Kingdom Rush Genesis
+2026-12-16 13:33:04,830 [INFO] Launch: 启动游戏 name=Kingdom Rush Genesis path=D:\Games\Kingdomrush6\Kingdom Rush 6 - Genesis TD (2026)\Kingdom Rush Genesis.exe
+2026-12-16 13:33:04,830 [INFO] Launch: === launch() called ===
+2026-12-16 13:33:04,830 [INFO] Launch:   path       = D:\Games\Kingdomrush6\Kingdom Rush 6 - Genesis TD (2026)\Kingdom Rush Genesis.exe
+2026-12-16 13:33:04,831 [INFO] Launch:   exe_name   = Kingdom Rush Genesis.exe
+2026-12-16 13:33:04,831 [INFO] Launch:   args       = ''
+2026-12-16 13:33:04,831 [INFO] Launch:   cwd        = D:\Games\Kingdomrush6\Kingdom Rush 6 - Genesis TD (2026)
+2026-12-16 13:33:04,831 [INFO] Launch:   sys.executable = D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe
+2026-12-16 13:33:04,831 [INFO] Launch:   frozen?    = False
+2026-12-16 13:33:04,831 [INFO] Launch:   platform   = win32
+2026-12-16 13:33:04,831 [INFO] Launch:   os.path.exists(path) = True
+2026-12-16 13:33:04,831 [INFO] Launch:   os.path.exists(cwd)  = True
+2026-12-16 13:33:04,831 [INFO] Launch:   os.path.isfile(path) = True
+2026-12-16 13:33:04,840 [INFO] Launch:   Popen succeeded, pid=31172, returncode=None
+2026-12-16 13:33:05,127 [INFO] GameMonitor: 运行列表变化: [] -> ['kingdom rush genesis.exe']
+2026-12-16 13:33:06,621 [INFO] GameMonitor: 前台焦点变化: is_game=True
+2026-12-16 13:33:11,132 [INFO] GameMonitor: 运行列表变化: ['kingdom rush genesis.exe'] -> []
+2026-12-16 13:33:11,132 [INFO] GameMonitor: 前台焦点变化: is_game=False
+2026-12-16 13:33:11,912 [INFO] Launch: 游戏退出 name=Kingdom Rush Genesis
+2026-12-16 13:33:14,883 [INFO] Launch: 游戏退出 name=Kingdom Rush Genesis
+2026-12-16 21:37:06,519 [INFO] Main: ==================================================
+2026-12-16 21:37:06,519 [INFO] Main: MPGameStarter 启动
+2026-12-16 21:37:06,519 [INFO] Main:   python=D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe  frozen=False

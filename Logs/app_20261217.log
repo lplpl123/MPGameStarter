@@ -1,0 +1,168 @@
+2026-12-17 08:48:21,082 [INFO] Main: ==================================================
+2026-12-17 08:48:21,082 [INFO] Main: MPGameStarter 启动
+2026-12-17 08:48:21,082 [INFO] Main:   python=D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe  frozen=False
+2026-12-17 08:48:42,720 [INFO] Launch: 启动游戏 name=DaveTheDiver path=D:\Games\Dive the diver\Dave The Diver\DaveTheDiver.exe
+2026-12-17 08:48:42,721 [INFO] Launch: === launch() called ===
+2026-12-17 08:48:42,721 [INFO] Launch:   path       = D:\Games\Dive the diver\Dave The Diver\DaveTheDiver.exe
+2026-12-17 08:48:42,721 [INFO] Launch:   exe_name   = DaveTheDiver.exe
+2026-12-17 08:48:42,721 [INFO] Launch:   args       = ''
+2026-12-17 08:48:42,757 [INFO] Launch:   cwd        = D:\Games\Dive the diver\Dave The Diver
+2026-12-17 08:48:42,757 [INFO] Launch:   sys.executable = D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe
+2026-12-17 08:48:42,757 [INFO] Launch:   frozen?    = False
+2026-12-17 08:48:42,757 [INFO] Launch:   platform   = win32
+2026-12-17 08:48:42,757 [INFO] Launch:   os.path.exists(path) = True
+2026-12-17 08:48:42,758 [INFO] Launch:   os.path.exists(cwd)  = True
+2026-12-17 08:48:42,758 [INFO] Launch:   os.path.isfile(path) = True
+2026-12-17 08:48:42,770 [INFO] Launch:   [740] 需要 UAC 提权，回退到 os.startfile(path='D:\\Games\\Dive the diver\\Dave The Diver\\DaveTheDiver.exe')
+2026-12-17 08:48:44,463 [INFO] Launch:   os.startfile 已调用（UAC 授权后由系统拉起进程）
+2026-12-17 08:48:45,691 [INFO] GameMonitor: 运行列表变化: [] -> ['davethediver.exe']
+2026-12-17 08:48:57,681 [INFO] GameMonitor: 前台焦点变化: is_game=True
+2026-12-17 08:49:26,181 [INFO] GameMonitor: 前台焦点变化: is_game=False
+2026-12-17 08:49:29,180 [INFO] GameMonitor: 运行列表变化: ['davethediver.exe'] -> []
+2026-12-17 08:49:31,666 [INFO] Launch: 启动游戏 name=DaveTheDiver path=D:\Games\Dive the diver\Dave The Diver\DaveTheDiver.exe
+2026-12-17 08:49:31,667 [INFO] Launch: === launch() called ===
+2026-12-17 08:49:31,667 [INFO] Launch:   path       = D:\Games\Dive the diver\Dave The Diver\DaveTheDiver.exe
+2026-12-17 08:49:31,667 [INFO] Launch:   exe_name   = DaveTheDiver.exe
+2026-12-17 08:49:31,667 [INFO] Launch:   args       = ''
+2026-12-17 08:49:31,667 [INFO] Launch:   cwd        = D:\Games\Dive the diver\Dave The Diver
+2026-12-17 08:49:31,667 [INFO] Launch:   sys.executable = D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe
+2026-12-17 08:49:31,667 [INFO] Launch:   frozen?    = False
+2026-12-17 08:49:31,667 [INFO] Launch:   platform   = win32
+2026-12-17 08:49:31,667 [INFO] Launch:   os.path.exists(path) = True
+2026-12-17 08:49:31,667 [INFO] Launch:   os.path.exists(cwd)  = True
+2026-12-17 08:49:31,667 [INFO] Launch:   os.path.isfile(path) = True
+2026-12-17 08:49:31,678 [INFO] Launch:   [740] 需要 UAC 提权，回退到 os.startfile(path='D:\\Games\\Dive the diver\\Dave The Diver\\DaveTheDiver.exe')
+2026-12-17 08:49:32,823 [INFO] Launch: 游戏退出 name=DaveTheDiver
+2026-12-17 08:49:33,227 [INFO] Launch:   os.startfile 已调用（UAC 授权后由系统拉起进程）
+2026-12-17 08:49:33,690 [INFO] GameMonitor: 运行列表变化: [] -> ['davethediver.exe']
+2026-12-17 08:49:35,193 [INFO] GameMonitor: 前台焦点变化: is_game=True
+2026-12-17 08:49:48,689 [INFO] GameMonitor: 前台焦点变化: is_game=False
+2026-12-17 08:49:50,181 [INFO] GameMonitor: 运行列表变化: ['davethediver.exe'] -> []
+2026-12-17 08:49:51,717 [INFO] Launch: 游戏退出 name=DaveTheDiver
+2026-12-17 08:49:52,832 [INFO] Launch: 游戏退出 name=DaveTheDiver
+2026-12-17 08:50:15,370 [INFO] Main: ==================================================
+2026-12-17 08:50:15,370 [INFO] Main: MPGameStarter 启动
+2026-12-17 08:50:15,370 [INFO] Main:   python=D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe  frozen=False
+2026-12-17 08:55:38,461 [INFO] Main: ==================================================
+2026-12-17 08:55:38,461 [INFO] Main: MPGameStarter 启动
+2026-12-17 08:55:38,461 [INFO] Main:   python=D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe  frozen=False
+2026-12-17 08:55:41,860 [INFO] Launch: 启动游戏 name=DaveTheDiver path=D:\Games\Dive the diver\Dave The Diver\DaveTheDiver.exe
+2026-12-17 08:55:41,860 [INFO] Launch: === launch() called ===
+2026-12-17 08:55:41,860 [INFO] Launch:   path       = D:\Games\Dive the diver\Dave The Diver\DaveTheDiver.exe
+2026-12-17 08:55:41,860 [INFO] Launch:   exe_name   = DaveTheDiver.exe
+2026-12-17 08:55:41,860 [INFO] Launch:   args       = ''
+2026-12-17 08:55:41,860 [INFO] Launch:   cwd        = D:\Games\Dive the diver\Dave The Diver
+2026-12-17 08:55:41,860 [INFO] Launch:   sys.executable = D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe
+2026-12-17 08:55:41,861 [INFO] Launch:   frozen?    = False
+2026-12-17 08:55:41,861 [INFO] Launch:   platform   = win32
+2026-12-17 08:55:41,861 [INFO] Launch:   os.path.exists(path) = True
+2026-12-17 08:55:41,861 [INFO] Launch:   os.path.exists(cwd)  = True
+2026-12-17 08:55:41,861 [INFO] Launch:   os.path.isfile(path) = True
+2026-12-17 08:55:41,880 [INFO] Launch:   [740] 需要 UAC 提权，回退到 cmd /c start (path='D:\\Games\\Dive the diver\\Dave The Diver\\DaveTheDiver.exe', cwd=D:\Games\Dive the diver\Dave The Diver)
+2026-12-17 08:55:41,891 [INFO] Launch:   cmd /c start 已调用（UAC 授权后由系统拉起进程）
+2026-12-17 08:56:17,827 [INFO] Main: ==================================================
+2026-12-17 08:56:17,828 [INFO] Main: MPGameStarter 启动
+2026-12-17 08:56:17,828 [INFO] Main:   python=D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe  frozen=False
+2026-12-17 08:56:23,690 [INFO] Launch: 启动游戏 name=Kingdom Rush Genesis path=D:\Games\Kingdomrush6\Kingdom Rush 6 - Genesis TD (2026)\Kingdom Rush Genesis.exe
+2026-12-17 08:56:23,691 [INFO] Launch: === launch() called ===
+2026-12-17 08:56:23,691 [INFO] Launch:   path       = D:\Games\Kingdomrush6\Kingdom Rush 6 - Genesis TD (2026)\Kingdom Rush Genesis.exe
+2026-12-17 08:56:23,691 [INFO] Launch:   exe_name   = Kingdom Rush Genesis.exe
+2026-12-17 08:56:23,691 [INFO] Launch:   args       = ''
+2026-12-17 08:56:23,691 [INFO] Launch:   cwd        = D:\Games\Kingdomrush6\Kingdom Rush 6 - Genesis TD (2026)
+2026-12-17 08:56:23,691 [INFO] Launch:   sys.executable = D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe
+2026-12-17 08:56:23,691 [INFO] Launch:   frozen?    = False
+2026-12-17 08:56:23,691 [INFO] Launch:   platform   = win32
+2026-12-17 08:56:23,691 [INFO] Launch:   os.path.exists(path) = True
+2026-12-17 08:56:23,691 [INFO] Launch:   os.path.exists(cwd)  = True
+2026-12-17 08:56:23,691 [INFO] Launch:   os.path.isfile(path) = True
+2026-12-17 08:57:26,033 [INFO] Launch:   Popen succeeded, pid=9636, returncode=None
+2026-12-17 08:57:26,047 [INFO] GameMonitor: 运行列表变化: [] -> ['kingdom rush genesis.exe']
+2026-12-17 08:57:28,667 [INFO] GameMonitor: 前台焦点变化: is_game=True
+2026-12-17 08:57:34,669 [INFO] GameMonitor: 运行列表变化: ['kingdom rush genesis.exe'] -> []
+2026-12-17 08:57:34,669 [INFO] GameMonitor: 前台焦点变化: is_game=False
+2026-12-17 08:57:39,512 [INFO] Main: ==================================================
+2026-12-17 08:57:39,512 [INFO] Main: MPGameStarter 启动
+2026-12-17 08:57:39,512 [INFO] Main:   python=D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe  frozen=False
+2026-12-17 08:57:43,396 [INFO] Launch: 启动游戏 name=DaveTheDiver path=D:\Games\Dive the diver\Dave The Diver\DaveTheDiver.exe
+2026-12-17 08:57:43,396 [INFO] Launch: === launch() called ===
+2026-12-17 08:57:43,396 [INFO] Launch:   path       = D:\Games\Dive the diver\Dave The Diver\DaveTheDiver.exe
+2026-12-17 08:57:43,396 [INFO] Launch:   exe_name   = DaveTheDiver.exe
+2026-12-17 08:57:43,396 [INFO] Launch:   args       = ''
+2026-12-17 08:57:43,396 [INFO] Launch:   cwd        = D:\Games\Dive the diver\Dave The Diver
+2026-12-17 08:57:43,396 [INFO] Launch:   sys.executable = D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe
+2026-12-17 08:57:43,427 [INFO] Launch:   frozen?    = False
+2026-12-17 08:57:43,428 [INFO] Launch:   platform   = win32
+2026-12-17 08:57:43,428 [INFO] Launch:   os.path.exists(path) = True
+2026-12-17 08:57:43,428 [INFO] Launch:   os.path.exists(cwd)  = True
+2026-12-17 08:57:43,428 [INFO] Launch:   os.path.isfile(path) = True
+2026-12-17 08:57:43,448 [INFO] Launch:   [740] 需要 UAC 提权，回退到 ShellExecuteW(runas) path='D:\\Games\\Dive the diver\\Dave The Diver\\DaveTheDiver.exe', cwd=D:\Games\Dive the diver\Dave The Diver
+2026-12-17 08:57:44,949 [INFO] Launch:   ShellExecuteW(runas) 已调用，返回码=42（UAC 授权后由系统拉起进程）
+2026-12-17 08:57:45,836 [INFO] GameMonitor: 运行列表变化: [] -> ['davethediver.exe']
+2026-12-17 08:57:47,332 [INFO] GameMonitor: 前台焦点变化: is_game=True
+2026-12-17 08:59:50,354 [INFO] GameMonitor: 前台焦点变化: is_game=False
+2026-12-17 08:59:53,354 [INFO] GameMonitor: 运行列表变化: ['davethediver.exe'] -> []
+2026-12-17 08:59:53,504 [INFO] Launch: 游戏退出 name=DaveTheDiver
+2026-12-17 09:03:03,395 [INFO] Main: ==================================================
+2026-12-17 09:03:03,395 [INFO] Main: MPGameStarter 启动
+2026-12-17 09:03:03,395 [INFO] Main:   python=D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe  frozen=False
+2026-12-17 09:03:09,292 [INFO] Launch: 启动游戏 name=Kingdom Rush Genesis path=D:\Games\Kingdomrush6\Kingdom Rush 6 - Genesis TD (2026)\Kingdom Rush Genesis.exe
+2026-12-17 09:03:09,292 [INFO] Launch: === launch() called ===
+2026-12-17 09:03:09,292 [INFO] Launch:   path       = D:\Games\Kingdomrush6\Kingdom Rush 6 - Genesis TD (2026)\Kingdom Rush Genesis.exe
+2026-12-17 09:03:09,292 [INFO] Launch:   exe_name   = Kingdom Rush Genesis.exe
+2026-12-17 09:03:09,292 [INFO] Launch:   args       = ''
+2026-12-17 09:03:09,292 [INFO] Launch:   cwd        = D:\Games\Kingdomrush6\Kingdom Rush 6 - Genesis TD (2026)
+2026-12-17 09:03:09,292 [INFO] Launch:   sys.executable = D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe
+2026-12-17 09:03:09,292 [INFO] Launch:   frozen?    = False
+2026-12-17 09:03:09,292 [INFO] Launch:   platform   = win32
+2026-12-17 09:03:09,292 [INFO] Launch:   os.path.exists(path) = True
+2026-12-17 09:03:09,293 [INFO] Launch:   os.path.exists(cwd)  = True
+2026-12-17 09:03:09,293 [INFO] Launch:   os.path.isfile(path) = True
+2026-12-17 09:03:09,305 [INFO] Launch:   Popen succeeded, pid=25328, returncode=None
+2026-12-17 09:03:09,714 [INFO] GameMonitor: 运行列表变化: [] -> ['kingdom rush genesis.exe']
+2026-12-17 09:03:11,212 [INFO] GameMonitor: 前台焦点变化: is_game=True
+2026-12-17 09:03:15,720 [INFO] GameMonitor: 运行列表变化: ['kingdom rush genesis.exe'] -> []
+2026-12-17 09:03:15,720 [INFO] GameMonitor: 前台焦点变化: is_game=False
+2026-12-17 09:03:19,350 [INFO] Launch: 游戏退出 name=Kingdom Rush Genesis
+2026-12-17 09:08:28,664 [INFO] Main: ==================================================
+2026-12-17 09:08:28,664 [INFO] Main: MPGameStarter 启动
+2026-12-17 09:08:28,664 [INFO] Main:   python=D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe  frozen=False
+2026-12-17 09:08:32,613 [INFO] Launch: 启动游戏 name=DaveTheDiver path=D:\Games\Dive the diver\Dave The Diver\DaveTheDiver.exe
+2026-12-17 09:08:32,613 [INFO] Launch: === launch() called ===
+2026-12-17 09:08:32,613 [INFO] Launch:   path       = D:\Games\Dive the diver\Dave The Diver\DaveTheDiver.exe
+2026-12-17 09:08:32,613 [INFO] Launch:   exe_name   = DaveTheDiver.exe
+2026-12-17 09:08:32,613 [INFO] Launch:   args       = ''
+2026-12-17 09:08:32,613 [INFO] Launch:   cwd        = D:\Games\Dive the diver\Dave The Diver
+2026-12-17 09:08:32,613 [INFO] Launch:   sys.executable = D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe
+2026-12-17 09:08:32,614 [INFO] Launch:   frozen?    = False
+2026-12-17 09:08:32,614 [INFO] Launch:   platform   = win32
+2026-12-17 09:08:32,614 [INFO] Launch:   os.path.exists(path) = True
+2026-12-17 09:08:32,614 [INFO] Launch:   os.path.exists(cwd)  = True
+2026-12-17 09:08:32,614 [INFO] Launch:   os.path.isfile(path) = True
+2026-12-17 09:08:32,635 [INFO] Launch:   [740] 需要 UAC 提权，回退到 ShellExecuteW(runas) path='D:\\Games\\Dive the diver\\Dave The Diver\\DaveTheDiver.exe', cwd=D:\Games\Dive the diver\Dave The Diver
+2026-12-17 09:08:33,913 [INFO] Launch:   ShellExecuteW(runas) 已调用，返回码=42（UAC 授权后由系统拉起进程）
+2026-12-17 09:08:34,165 [INFO] GameMonitor: 运行列表变化: [] -> ['davethediver.exe']
+2026-12-17 09:08:37,170 [INFO] GameMonitor: 前台焦点变化: is_game=True
+2026-12-17 09:09:08,664 [INFO] GameMonitor: 运行列表变化: ['davethediver.exe'] -> []
+2026-12-17 09:09:08,665 [INFO] GameMonitor: 前台焦点变化: is_game=False
+2026-12-17 09:09:12,674 [INFO] Launch: 游戏退出 name=DaveTheDiver
+2026-12-17 09:09:15,870 [INFO] Launch: 启动游戏 name=hollow_knight path=D:\GamePlatforms\Steam\steamapps\common\Hollow Knight\hollow_knight.exe
+2026-12-17 09:09:15,870 [INFO] Launch: === launch() called ===
+2026-12-17 09:09:15,870 [INFO] Launch:   path       = D:\GamePlatforms\Steam\steamapps\common\Hollow Knight\hollow_knight.exe
+2026-12-17 09:09:15,870 [INFO] Launch:   exe_name   = hollow_knight.exe
+2026-12-17 09:09:15,870 [INFO] Launch:   args       = ''
+2026-12-17 09:09:15,870 [INFO] Launch:   cwd        = D:\GamePlatforms\Steam\steamapps\common\Hollow Knight
+2026-12-17 09:09:15,870 [INFO] Launch:   sys.executable = D:\Projects\InterpreterProjects\GUIPython\Venv\Scripts\python3.exe
+2026-12-17 09:09:15,870 [INFO] Launch:   frozen?    = False
+2026-12-17 09:09:15,871 [INFO] Launch:   platform   = win32
+2026-12-17 09:09:15,871 [INFO] Launch:   os.path.exists(path) = True
+2026-12-17 09:09:15,871 [INFO] Launch:   os.path.exists(cwd)  = True
+2026-12-17 09:09:15,871 [INFO] Launch:   os.path.isfile(path) = True
+2026-12-17 09:09:16,037 [INFO] Launch:   Popen succeeded, pid=20896, returncode=None
+2026-12-17 09:09:16,174 [INFO] GameMonitor: 运行列表变化: [] -> ['hollow_knight.exe']
+2026-12-17 09:09:34,168 [INFO] GameMonitor: 运行列表变化: ['hollow_knight.exe'] -> []
+2026-12-17 09:09:35,922 [INFO] Launch: 游戏退出 name=hollow_knight
+2026-12-17 09:11:17,685 [INFO] GameMonitor: 运行列表变化: [] -> ['hollow_knight.exe']
+2026-12-17 09:11:49,190 [INFO] GameMonitor: 前台焦点变化: is_game=True
+2026-12-17 09:11:53,688 [INFO] GameMonitor: 运行列表变化: ['hollow_knight.exe'] -> []
+2026-12-17 09:11:53,688 [INFO] GameMonitor: 前台焦点变化: is_game=False
+2026-12-17 09:11:56,000 [INFO] Launch: 游戏退出 name=hollow_knight

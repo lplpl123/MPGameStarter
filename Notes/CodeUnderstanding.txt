@@ -1,0 +1,14 @@
+
+
+
+主程序入口：
+    GUIMain_v0.1.0
+
+Src/BigPicture:
+    大屏模式的入口
+
+
+
+草稿：
+bigpicture只是一个qwidget，它的父级是MainWindow
+每一个游戏是通过一个游戏卡片类来实现的GameTile
